@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="18" fill="#7a2e2a"/>
+  <!-- página da caderneta -->
+  <rect x="34" y="18" width="140" height="156" rx="6" fill="#f7efdb"/>
+  <g stroke="#b9cbe0" stroke-width="2">
+    <line x1="34" y1="52" x2="174" y2="52"/><line x1="34" y1="76" x2="174" y2="76"/>
+    <line x1="34" y1="100" x2="174" y2="100"/><line x1="34" y1="124" x2="174" y2="124"/>
+    <line x1="34" y1="148" x2="174" y2="148"/>
+  </g>
+  <line x1="58" y1="18" x2="58" y2="174" stroke="#d98a80" stroke-width="3"/>
+  <!-- espiral -->
+  <g fill="none" stroke="#8a7a52" stroke-width="4">
+    <path d="M22 40 q14 -12 28 0"/><path d="M22 74 q14 -12 28 0"/>
+    <path d="M22 108 q14 -12 28 0"/><path d="M22 142 q14 -12 28 0"/>
+  </g>
+  <g fill="#e9dcbc" stroke="#c9b98d" stroke-width="2">
+    <circle cx="44" cy="44" r="6"/><circle cx="44" cy="78" r="6"/>
+    <circle cx="44" cy="112" r="6"/><circle cx="44" cy="146" r="6"/>
+  </g>
+  <!-- anotações -->
+  <g stroke="#33507a" stroke-width="3" stroke-linecap="round">
+    <path d="M68 46 q18 -6 34 0 q14 5 28 0" fill="none"/>
+    <path d="M68 70 q14 -5 26 0 q16 6 30 0" fill="none"/>
+    <path d="M68 94 q20 -6 36 0" fill="none"/>
+  </g>
+  <!-- carimbo CONFIO -->
+  <g transform="rotate(-8 118 132)">
+    <rect x="72" y="114" width="92" height="36" rx="5" fill="none" stroke="#2e7d46" stroke-width="4"/>
+    <text x="118" y="139" font-family="monospace" font-size="19" font-weight="bold"
+      letter-spacing="2" fill="#2e7d46" text-anchor="middle">CONFIO</text>
+  </g>
+  <text x="104" y="188" font-family="Georgia,serif" font-size="13" letter-spacing="3" fill="#f7efdb" text-anchor="middle">ARA 936</text>
+</svg>
